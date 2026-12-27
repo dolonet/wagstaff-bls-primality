@@ -1,5 +1,15 @@
 # wagstaff-bls-primality
 
+> [!IMPORTANT]
+> This repository preserves the original 2026 releases. Work has moved to
+> [dolonet/science](https://github.com/dolonet/science/tree/main/number-theory/wagstaff-primes).
+> Please use the revised paper and verification instructions there.
+> The criterion printed in §3.1 of the first manuscript can give a false
+> positive. See the [errata](https://github.com/dolonet/science/blob/main/number-theory/wagstaff-primes/ERRATA.md)
+> for the correction and its effect on the three certificates.
+> The [historical archive](https://github.com/dolonet/science/tree/main/number-theory/wagstaff-primes/archive/v1)
+> includes the original manuscript, release notes and Git history.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19643792.svg)](https://doi.org/10.5281/zenodo.19643792)
 
 Unconditional primality proofs of the Wagstaff numbers
